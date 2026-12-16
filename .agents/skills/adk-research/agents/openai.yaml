@@ -1,0 +1,6 @@
+interface:
+  display_name: "継続調査"
+  short_description: "長期調査、比較実験、検査器の改善を依頼されたときに、仮説、対照、判断と打切条件を固定する。"
+  default_prompt: "$adk-research 一つの仮説と対照、見直す条件を含む調査計画を作ってください。"
+policy:
+  allow_implicit_invocation: false

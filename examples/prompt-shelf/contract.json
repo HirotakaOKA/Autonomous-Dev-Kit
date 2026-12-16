@@ -1,0 +1,372 @@
+{
+  "stable": {
+    "appends": [
+      "eq",
+      1
+    ],
+    "attachments": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ]
+  },
+  "attachmentSwap": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ]
+  },
+  "tabSwitch": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ]
+  },
+  "staleVersion": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "refresh": [
+      "eq",
+      true
+    ]
+  },
+  "corruptImport": {
+    "changes": [
+      "eq",
+      0
+    ],
+    "partial": [
+      "eq",
+      false
+    ]
+  },
+  "reimport": {
+    "imports": [
+      "eq",
+      2
+    ],
+    "records": [
+      "eq",
+      1
+    ],
+    "duplicateVersions": [
+      "eq",
+      0
+    ]
+  },
+  "fork": {
+    "branches": [
+      "eq",
+      2
+    ],
+    "assetsIntact": [
+      "eq",
+      true
+    ],
+    "unrelatedUnchanged": [
+      "eq",
+      true
+    ]
+  },
+  "toggleDisplayTextareaText": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "toggleDisplayTextareaImage": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "toggleDisplayRichText": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "toggleDisplayRichImage": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "changeConversationTextareaText": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "changeConversationTextareaImage": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "changeConversationRichText": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "changeConversationRichImage": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "retitleTextareaText": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "retitleTextareaImage": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "retitleRichText": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "retitleRichImage": {
+    "appends": [
+      "eq",
+      0
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "draftUnchanged": [
+      "eq",
+      true
+    ],
+    "attachmentsIntact": [
+      "eq",
+      true
+    ]
+  },
+  "legacyBackup": {
+    "schemaOlder": [
+      "eq",
+      true
+    ],
+    "versionsIntact": [
+      "eq",
+      true
+    ],
+    "assetsIntact": [
+      "eq",
+      true
+    ],
+    "externalRequests": [
+      "eq",
+      0
+    ]
+  },
+  "narrowJapanese": {
+    "widthPx": [
+      "eq",
+      320
+    ],
+    "visibleTail": [
+      "eq",
+      true
+    ],
+    "overflow": [
+      "eq",
+      false
+    ]
+  },
+  "wideJapanese": {
+    "widthPx": [
+      "eq",
+      448
+    ],
+    "visibleTail": [
+      "eq",
+      true
+    ],
+    "overflow": [
+      "eq",
+      false
+    ]
+  },
+  "activeImage": {
+    "attachmentsAdded": [
+      "eq",
+      1
+    ],
+    "sends": [
+      "eq",
+      0
+    ],
+    "duplicate": [
+      "eq",
+      false
+    ]
+  }
+}

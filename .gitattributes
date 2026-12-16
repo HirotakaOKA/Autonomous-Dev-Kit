@@ -1,0 +1,2 @@
+# Verification uses raw bytes, including cross-platform ZIP and adapter boundaries.
+* -text

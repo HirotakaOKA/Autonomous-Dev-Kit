@@ -1,0 +1,9 @@
+{
+  "format": "workcycle.adapter/1",
+  "name": "presence",
+  "version": 1,
+  "checks": [
+    "required"
+  ],
+  "description": "台帳に必要な項目名が列挙されているか。内容はレビューする。"
+}

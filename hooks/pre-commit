@@ -1,0 +1,5 @@
+#!/bin/sh
+# Only runs when explicitly selected as a Git hook.
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec python3 -IB "$here/check_index.py"

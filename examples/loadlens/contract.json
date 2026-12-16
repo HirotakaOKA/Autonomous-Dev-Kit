@@ -1,0 +1,123 @@
+{
+  "missing": {
+    "observed": [
+      "eq",
+      3
+    ],
+    "missing": [
+      "eq",
+      1
+    ],
+    "mean": [
+      "eq",
+      4
+    ]
+  },
+  "preview": {
+    "sequence": [
+      "eq",
+      [
+        "select",
+        "inspect"
+      ]
+    ],
+    "confirmed": [
+      "eq",
+      false
+    ]
+  },
+  "enter": {
+    "sequence": [
+      "eq",
+      [
+        "select",
+        "inspect",
+        "enter",
+        "commit"
+      ]
+    ],
+    "confirmedMs": [
+      "eq",
+      750
+    ]
+  },
+  "cancel": {
+    "sequence": [
+      "eq",
+      [
+        "select",
+        "escape"
+      ]
+    ],
+    "commits": [
+      "eq",
+      0
+    ]
+  },
+  "sameTreeNewRevision": {
+    "treeMatches": [
+      "eq",
+      true
+    ],
+    "revisionMatches": [
+      "eq",
+      false
+    ],
+    "accepted": [
+      "eq",
+      false
+    ]
+  },
+  "wrongUtc": {
+    "selectedMs": [
+      "eq",
+      750
+    ],
+    "confirmedMs": [
+      "eq",
+      250
+    ],
+    "accepted": [
+      "eq",
+      false
+    ]
+  },
+  "missingProjection": {
+    "projected": [
+      "eq",
+      false
+    ],
+    "accepted": [
+      "eq",
+      false
+    ]
+  },
+  "narrow": {
+    "currentMs": [
+      "eq",
+      750
+    ],
+    "detailMs": [
+      "eq",
+      750
+    ],
+    "focusVisible": [
+      "eq",
+      true
+    ]
+  },
+  "wide": {
+    "currentMs": [
+      "eq",
+      750
+    ],
+    "detailMs": [
+      "eq",
+      750
+    ],
+    "focusVisible": [
+      "eq",
+      true
+    ]
+  }
+}

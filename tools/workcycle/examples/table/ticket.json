@@ -1,0 +1,17 @@
+{
+  "id": "weekly",
+  "title": "集計報告の確認",
+  "target": {
+    "name": "週次表",
+    "revision": "w6"
+  },
+  "adapter": "totals@1",
+  "limit": 2,
+  "inputs": {
+    "rows": "values.csv"
+  },
+  "criteria": {
+    "population": "空欄を分母から外す。0は1観測。",
+    "aggregate": "観測数、欠測数、合計、平均を照合する。"
+  }
+}

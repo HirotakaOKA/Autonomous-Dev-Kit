@@ -1,0 +1,58 @@
+[
+  {
+    "id": "selection-order",
+    "state": "active",
+    "origin": "LoadLens",
+    "title": "選択と確定を時系列で分ける",
+    "trigger": "見えている値を確定入力の証拠にしてしまう",
+    "test": "選択、画面採取、Enter、確定通知の順と対象時刻を照合する。Enter 前の確定と別の UTC 値を拒否する。",
+    "limit": "画面の見た目や人が読み取れたかは別途点検する。",
+    "revisit": "確定方法や時間表現が変わったとき",
+    "evidence": "examples/loadlens/contract.json"
+  },
+  {
+    "id": "display-path",
+    "state": "active",
+    "origin": "AZURE RELAY",
+    "title": "設定値と実際の描画を分ける",
+    "trigger": "軽量経路への移行や保存失敗で画面が変わる",
+    "test": "同一入力で初動と静止、縦と横、通常と互換、再読込後を記録する。保存できないときは旧値と現選択を区別する。",
+    "limit": "模擬タッチと GPU の代替実装では実機の操作感や性能を推定できない。",
+    "revisit": "描画系または保存領域を変更したとき",
+    "evidence": "examples/azure-relay/contract.json"
+  },
+  {
+    "id": "joint-retest",
+    "state": "active",
+    "origin": "AFTER BLUE",
+    "title": "単独で通る変更を組み合わせて検査する",
+    "trigger": "ファイルは別だが同一の予算や寸法に影響する",
+    "test": "二つの単独候補と結合後を同じ基準で試す。梁と床の例では結合後の 2100 mm を拒否し、2250 mm を通す。",
+    "limit": "作業者名や合格票だけでは本人性も利用者の承認も証明できない。",
+    "revisit": "依存関係または合成規則の変更時",
+    "evidence": "tools/fleet/test/joint.py"
+  },
+  {
+    "id": "draft-identity",
+    "state": "active",
+    "origin": "Prompt Shelf",
+    "title": "下書きへ触れる直前に相手と版を再確認する",
+    "trigger": "非同期の照合中にタブ、既存添付、入力欄、素材の版が入れ替わる",
+    "test": "安定時は一度だけ追記。差し替え時は双方の下書きと添付を保ち送信ゼロ。再取込と分岐保存は別の空プロファイルでも検証する。",
+    "limit": "模擬ページで安定しても実サービスや他端末の動作は未確定。",
+    "revisit": "入力方式、対象ページの構造、バックアップ形式の変更時",
+    "evidence": "examples/prompt-shelf/contract.json"
+  },
+  {
+    "id": "url-only",
+    "state": "retired",
+    "origin": "Prompt Shelf",
+    "title": "URL 一致だけで同じ下書きとみなす案",
+    "trigger": "同じ URL のまま添付やフォームが入れ替わる",
+    "test": "フォーカス中の添付交換で旧操作が無効になることを確認する。",
+    "limit": "URL が同じでも入力先の同一性を保証できないため廃止した例。",
+    "revisit": "過去の判断を調べるときだけ参照する",
+    "evidence": "examples/prompt-shelf/contract.json",
+    "superseded_by": "draft-identity"
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "portrait": {
+    "default": [
+      "eq",
+      "low"
+    ],
+    "minHitPx": [
+      "min",
+      44
+    ],
+    "overflow": [
+      "max",
+      1
+    ]
+  },
+  "landscape": {
+    "available": [
+      "eq",
+      [
+        "high",
+        "medium",
+        "low"
+      ]
+    ],
+    "orientation": [
+      "eq",
+      "landscape"
+    ]
+  },
+  "quota": {
+    "selected": [
+      "eq",
+      "high"
+    ],
+    "saved": [
+      "eq",
+      "medium"
+    ],
+    "afterReload": [
+      "eq",
+      "medium"
+    ],
+    "notice": [
+      "eq",
+      true
+    ]
+  },
+  "contextLoss": {
+    "selected": [
+      "eq",
+      "high"
+    ],
+    "mirror": [
+      "eq",
+      false
+    ],
+    "fallback": [
+      "eq",
+      true
+    ]
+  },
+  "offline": {
+    "externalRequests": [
+      "eq",
+      0
+    ]
+  },
+  "corrupt": {
+    "savedValid": [
+      "eq",
+      false
+    ],
+    "defaultLevel": [
+      "eq",
+      "low"
+    ],
+    "runnable": [
+      "eq",
+      true
+    ]
+  },
+  "blocked": {
+    "selected": [
+      "eq",
+      "medium"
+    ],
+    "saved": [
+      "eq",
+      false
+    ],
+    "notice": [
+      "eq",
+      true
+    ]
+  },
+  "clock": {
+    "changedWhilePaused": [
+      "eq",
+      false
+    ],
+    "firstFrame": [
+      "eq",
+      "noon"
+    ],
+    "afterResume": [
+      "eq",
+      "noon"
+    ]
+  },
+  "fall": {
+    "resetToStable": [
+      "eq",
+      true
+    ],
+    "mapKept": [
+      "eq",
+      true
+    ]
+  },
+  "mirrorOnlyHigh": {
+    "regularPasses": [
+      "eq",
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "fallbackPasses": [
+      "eq",
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

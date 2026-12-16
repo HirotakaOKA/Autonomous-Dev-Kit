@@ -1,0 +1,98 @@
+{
+  "roundTrip": {
+    "forward": [
+      "eq",
+      true
+    ],
+    "reverse": [
+      "eq",
+      true
+    ],
+    "resetCount": [
+      "eq",
+      0
+    ]
+  },
+  "separate": {
+    "left": [
+      "eq",
+      2400
+    ],
+    "right": [
+      "eq",
+      2400
+    ]
+  },
+  "jointBad": {
+    "value": [
+      "eq",
+      2100
+    ],
+    "accepted": [
+      "eq",
+      false
+    ]
+  },
+  "jointGood": {
+    "value": [
+      "min",
+      2200
+    ],
+    "accepted": [
+      "eq",
+      true
+    ]
+  },
+  "engineScope": {
+    "ueExecuted": [
+      "eq",
+      false
+    ],
+    "rtxMeasured": [
+      "eq",
+      false
+    ]
+  },
+  "unavailableWorktree": {
+    "snapshotPresent": [
+      "eq",
+      false
+    ],
+    "claimsNewVersion": [
+      "eq",
+      false
+    ],
+    "approval": [
+      "eq",
+      false
+    ]
+  },
+  "retainedFailure": {
+    "failedCandidateSaved": [
+      "eq",
+      true
+    ],
+    "restoreFailedCandidate": [
+      "eq",
+      false
+    ],
+    "baseRestorable": [
+      "eq",
+      true
+    ]
+  },
+  "unverifiedHardware": {
+    "hostChecksOnly": [
+      "eq",
+      true
+    ],
+    "packaged": [
+      "eq",
+      false
+    ],
+    "frameTimeClaimed": [
+      "eq",
+      false
+    ]
+  }
+}

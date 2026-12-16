@@ -1,0 +1,16 @@
+{
+  "id": "monthly",
+  "title": "必須項目の確認",
+  "target": {
+    "name": "月次報告の目次",
+    "revision": "2026-12-a"
+  },
+  "adapter": "presence@1",
+  "limit": 1,
+  "inputs": {
+    "fields": "fields.txt"
+  },
+  "criteria": {
+    "required": "指定項目を1行に1つ列挙する。目視で月と適用部署を照合する。"
+  }
+}

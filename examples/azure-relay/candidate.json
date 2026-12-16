@@ -1,0 +1,11 @@
+{
+  "source": "synthetic",
+  "fixture": {
+    "levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "browser": "synthetic"
+  }
+}

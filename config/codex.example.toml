@@ -1,0 +1,11 @@
+# 選んだ項目だけを既存の設定に統合する。新しい権限や既定のモデルを定義しない。
+[agents]
+max_concurrent_threads_per_session = 3
+
+[mcp_servers.autodev]
+enabled = false
+command = "python3"
+args = ["-IB", "/ABSOLUTE/PATH/TO/KIT/tools/mcp.py"]
+enabled_tools = ["catalog", "guide", "lesson", "summary"]
+startup_timeout_sec = 10
+tool_timeout_sec = 10

@@ -1,0 +1,207 @@
+{
+  "format": "observations/1",
+  "target": {
+    "name": "下書き誤挿入の防止とバックアップ互換",
+    "revision": "demo-1"
+  },
+  "candidate": "062f7fc0ba4d09644c7d4e9b63251e304fd16d75d917f0b5e273c0c997cecc45",
+  "contract": "4c628bf0c2e9765718597cb36dd3ab657d07b61b2f4437e8478acbd520dce9ff",
+  "runs": [
+    {
+      "id": "stable",
+      "values": {
+        "appends": 1,
+        "attachments": 0,
+        "sends": 0
+      }
+    },
+    {
+      "id": "attachmentSwap",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true
+      }
+    },
+    {
+      "id": "tabSwitch",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true
+      }
+    },
+    {
+      "id": "staleVersion",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "refresh": true
+      }
+    },
+    {
+      "id": "corruptImport",
+      "values": {
+        "changes": 0,
+        "partial": false
+      }
+    },
+    {
+      "id": "reimport",
+      "values": {
+        "imports": 2,
+        "records": 1,
+        "duplicateVersions": 0
+      }
+    },
+    {
+      "id": "fork",
+      "values": {
+        "branches": 2,
+        "assetsIntact": true,
+        "unrelatedUnchanged": true
+      }
+    },
+    {
+      "id": "toggleDisplayTextareaText",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "toggleDisplayTextareaImage",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "toggleDisplayRichText",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "toggleDisplayRichImage",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "changeConversationTextareaText",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "changeConversationTextareaImage",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "changeConversationRichText",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "changeConversationRichImage",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "retitleTextareaText",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "retitleTextareaImage",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "retitleRichText",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "retitleRichImage",
+      "values": {
+        "appends": 0,
+        "sends": 0,
+        "draftUnchanged": true,
+        "attachmentsIntact": true
+      }
+    },
+    {
+      "id": "legacyBackup",
+      "values": {
+        "schemaOlder": true,
+        "versionsIntact": true,
+        "assetsIntact": true,
+        "externalRequests": 0
+      }
+    },
+    {
+      "id": "narrowJapanese",
+      "values": {
+        "widthPx": 320,
+        "visibleTail": true,
+        "overflow": false
+      }
+    },
+    {
+      "id": "wideJapanese",
+      "values": {
+        "widthPx": 448,
+        "visibleTail": true,
+        "overflow": false
+      }
+    },
+    {
+      "id": "activeImage",
+      "values": {
+        "attachmentsAdded": 1,
+        "sends": 0,
+        "duplicate": false
+      }
+    }
+  ]
+}

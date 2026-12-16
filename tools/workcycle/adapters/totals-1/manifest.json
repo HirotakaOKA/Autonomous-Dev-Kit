@@ -1,0 +1,10 @@
+{
+  "format": "workcycle.adapter/1",
+  "name": "totals",
+  "version": 1,
+  "checks": [
+    "population",
+    "aggregate"
+  ],
+  "description": "区ごとの窓口利用者数。空欄と0を区別し、分母と集計値を確認。"
+}

@@ -1,0 +1,7 @@
+{
+  "format":"workcycle.adapter/1",
+  "name":"labelpick",
+  "version":1,
+  "checks":["schema","identity","demand","available","priority"],
+  "description":"架空のラベル紙の出庫指示を、出庫依頼と在庫表の版・数量・保留・残存日数・期限順に照合。実在庫と現物品質は対象外。"
+}

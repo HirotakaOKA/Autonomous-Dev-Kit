@@ -1,0 +1,6 @@
+interface:
+  display_name: "pstack の任意利用"
+  short_description: "pstack-for-codex の固定版を明示的に参照したいときに、現在の工程に合う資料や任意の計画検査を案内する。"
+  default_prompt: "$adk-pstack pstack の固定版を照合し、現工程に合う観点を二つ選んでください。"
+policy:
+  allow_implicit_invocation: false

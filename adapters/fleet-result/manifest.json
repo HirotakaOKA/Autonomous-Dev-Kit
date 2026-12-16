@@ -1,0 +1,7 @@
+{
+  "format": "workcycle.adapter/1",
+  "name": "fleet-result",
+  "version": 1,
+  "checks": ["identity", "independent", "retest"],
+  "description": "Fleet の基準・計画・実行の識別子、全担当の審査、組立後の試験を点検。元の Fleet 検査は kit.py が行う。"
+}

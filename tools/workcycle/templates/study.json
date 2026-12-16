@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "unseen",
+    "expected": false,
+    "why": "判定の根拠と発見元を書く",
+    "text": "独立担当が保留した類似文書をここに置く"
+  },
+  {
+    "kind": "normal",
+    "expected": true,
+    "why": "健全な対照例",
+    "text": "正しい文書の全文"
+  },
+  {
+    "kind": "exception",
+    "expected": true,
+    "why": "適用外の箇所に同じ形がある",
+    "text": "例外を含む正しい文書の全文"
+  }
+]

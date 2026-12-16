@@ -1,0 +1,10 @@
+{
+  "format": "workcycle.adapter/1",
+  "name": "balance",
+  "version": 1,
+  "checks": [
+    "population",
+    "remaining"
+  ],
+  "description": "出庫依頼と確定明細を伝票番号で突合し、締日までの未出庫数を照合する。明細重複や不明伝票は集計しない。"
+}

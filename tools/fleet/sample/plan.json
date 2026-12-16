@@ -1,0 +1,62 @@
+{
+  "format": "fleet/1",
+  "name": "PairSum",
+  "root": "213aec797090433e6c88add50f138f7cd965e7395e1e7c5dad928e629a837d33",
+  "validator": "Check.py",
+  "final": {
+    "total": "各列の和と総計を元の数列から再計算し、十進数一行の表記もバイト単位で照合する。"
+  },
+  "jobs": [
+    {
+      "id": "left",
+      "owner": "mei",
+      "reviewer": "auditL",
+      "needs": [],
+      "write": [
+        "parts/left/"
+      ],
+      "deliver": [
+        "parts/left/n.txt"
+      ],
+      "intent": "左列の整数を合計する。",
+      "accept": {
+        "value": "左列の和を余計な符号・桁・空白のない十進数一行で記録し、LF を一つ付ける。"
+      }
+    },
+    {
+      "id": "right",
+      "owner": "kei",
+      "reviewer": "auditR",
+      "needs": [],
+      "write": [
+        "parts/right/n.txt"
+      ],
+      "deliver": [
+        "parts/right/n.txt"
+      ],
+      "intent": "右列の整数を合計する。",
+      "accept": {
+        "value": "右列の和を余計な符号・桁・空白のない十進数一行で記録し、LF を一つ付ける。"
+      }
+    },
+    {
+      "id": "join",
+      "owner": "rin",
+      "reviewer": "auditT",
+      "needs": [
+        "left",
+        "right"
+      ],
+      "write": [
+        "total.txt"
+      ],
+      "deliver": [
+        "total.txt"
+      ],
+      "intent": "検査済みの両列の和を読み、総計を求める。",
+      "accept": {
+        "value": "二つの結果を加えて、総計を余計な符号・桁・空白のない十進数一行と末尾 LF で記録する。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "format": "workcycle.adapter/1",
+  "name": "brief",
+  "version": 2,
+  "checks": [
+    "form",
+    "evidence"
+  ],
+  "description": "各箇条書き末尾の出典と参照先を照合。内容の意味は独立レビュー。"
+}

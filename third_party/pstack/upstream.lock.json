@@ -1,0 +1,320 @@
+{
+  "commit": "8d21ce03235e59f4cd3b7f3c5ea1bec11c16c96a",
+  "files": {
+    "LICENSE": {
+      "blob": "6b5400237fdf6545be0b8fae370d6f2fcff8fb25",
+      "path": "LICENSE",
+      "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e"
+    },
+    "NOTICE": {
+      "blob": "7beaecdd5626ff8a365e7312690cef9806dd65ec",
+      "path": "NOTICE",
+      "sha256": "da9a9e759fbea246a6a70701c0f133c810717c9f071f8c4d4ea44e13d5ff023c"
+    },
+    "check-plan.mjs.txt": {
+      "blob": "9ad9ef66fa903da6db40ace1601059de946ff0c7",
+      "path": "skills/poteto-mode/scripts/check-plan.mjs",
+      "sha256": "95363c059b480b7fa88598b4f6a9f839216c9d3f9b5f901a91def10e52558708"
+    }
+  },
+  "origin": "https://github.com/Aqua-123/pstack-for-codex",
+  "skills": {
+    "architect": {
+      "blob": "a45c274db99c8695ff4c9fe57c9768d27ce862ee",
+      "path": "skills/architect/SKILL.md",
+      "sha256": "af09d7b74dcd3edddeb36d71e0fa741eb91d528bb02a6735c62d781c0cb494a0"
+    },
+    "arena": {
+      "blob": "c6964b7adcc9f2adbb3f53e9c28df0d465669ad6",
+      "path": "skills/arena/SKILL.md",
+      "sha256": "3dc1c4afe5566fd3520774366b71ae642aef328f2be2cff9d9a2cc4f92a4fb2b"
+    },
+    "automate-me": {
+      "blob": "f77092a3d086448cdfe4e6c96ebf3181adb29f9d",
+      "path": "skills/automate-me/SKILL.md",
+      "sha256": "b3dd7a627fa43d227b8eb67271483c2b3a9fd08bd1c4e5b9c001d88a2647a5b8"
+    },
+    "benchmark-checklist": {
+      "blob": "45a6e4970e8972f23ed1b307a5112a5881870532",
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "sha256": "ed161c48b57cb0d76f10879d39cfe0aa843ef83a77d64e3d8c88a9d3ab0137e7"
+    },
+    "blast-radius": {
+      "blob": "050e44f2a319f622fb9af54248089f1772a9c3c4",
+      "path": "skills/blast-radius/SKILL.md",
+      "sha256": "b66215e0280bb388bf31fc83ed6f293a4ac892a3c95ceee8ede8aa232b3cb28e"
+    },
+    "bro": {
+      "blob": "86ce4b5ff933a66ef0f5f1d75ad42c89a74da766",
+      "path": "skills/bro/SKILL.md",
+      "sha256": "7adcbd1db3cdcb7eacb39369171aedd5466d2f7d897ee0c40fba1496b88bbe41"
+    },
+    "correct": {
+      "blob": "9d4c305a641b3943383a0c4efd92abdd094b625d",
+      "path": "skills/correct/SKILL.md",
+      "sha256": "00487c8755af345662031a68fec65e92f38356cee438d871a2d54247fa9094fb"
+    },
+    "create-formal-verification-skill": {
+      "blob": "1a3968c3998ff2ab88cc12dd5cf83b1678051526",
+      "path": "skills/create-formal-verification-skill/SKILL.md",
+      "sha256": "a24a471784e493367c407b6427966cc22cd35f3c4367ca62e62bc10937cd3b2b"
+    },
+    "create-verification-skill": {
+      "blob": "aa8fd1d95272db899ce0c5e0efe235a3e4c079db",
+      "path": "skills/create-verification-skill/SKILL.md",
+      "sha256": "530432d128691f7177cacc2fe740b888dfa316daad67f9e6b91928401d3af790"
+    },
+    "figure-it-out": {
+      "blob": "663fc5b5bdaa92d37e9e472ece9347a5d743cce1",
+      "path": "skills/figure-it-out/SKILL.md",
+      "sha256": "f5bf2b02cfd365e126c7db182c7bd59ae3ef2f482a5c4e973e5787e2a7252a46"
+    },
+    "how": {
+      "blob": "264665c791a3ff107d81d959935ecbd1960ca66a",
+      "path": "skills/how/SKILL.md",
+      "sha256": "d809a32c17dd7801a2a0f7d753d503c837c057e6f31b4b8a9298d58e0f771e37"
+    },
+    "in-your-own-words": {
+      "blob": "f41f0814cdc53ebfdab507e3f35f7bda71a89bd1",
+      "path": "skills/in-your-own-words/SKILL.md",
+      "sha256": "0b628a0f35da18aecd2e506bf4a8ae849b2e2e02f27b33cacf2b9a0e00353dbd"
+    },
+    "interrogate": {
+      "blob": "6fd6ac123627af324ace87cdd66721c8b85654b5",
+      "path": "skills/interrogate/SKILL.md",
+      "sha256": "1b777380885ba8c5aed92a0c626c5b539b77e3fa5bc7a616f1f4c650c429b05d"
+    },
+    "ketchup": {
+      "blob": "4d5c4dca7942fcbcf17f125db98c32743473a639",
+      "path": "skills/ketchup/SKILL.md",
+      "sha256": "b622204da1d70900c6a6dee81d97cd9f640f0404926464ac04d9fb4cab2a2993"
+    },
+    "ketchup-video": {
+      "blob": "f1c09b764823b5141fdf7e13bd40dcc053a07667",
+      "path": "skills/ketchup-video/SKILL.md",
+      "sha256": "677b778494d536c950dc07498652b1e00516d9827c6d009b35ff48c9e258fc8e"
+    },
+    "maintain-formal-verification-skill": {
+      "blob": "7f9224d06bbc21c410f2c994c1a539aa4d48324e",
+      "path": "skills/maintain-formal-verification-skill/SKILL.md",
+      "sha256": "adc1f77231b474097e427bb446baa111a7dc24a6c9c48f4d555ad9d29c79b2ce"
+    },
+    "maintain-verification-skill": {
+      "blob": "4c5017c5178d4d6ca60a6dc8bc3a48bfbe9742ec",
+      "path": "skills/maintain-verification-skill/SKILL.md",
+      "sha256": "9e7a9f86b3311f283550065d40e5a9b2c8b4638f2efeada0dde0f5cf95b5fb56"
+    },
+    "make-bot-ui": {
+      "blob": "8490cf312712da0aad31a22026f0082128b4402d",
+      "path": "skills/make-bot-ui/SKILL.md",
+      "sha256": "58e77aa17ffbe009651dcaa17fc6559e11f19c735253da0a246c6cdfdb589cc0"
+    },
+    "no-comments": {
+      "blob": "6182827d8ef05ef97e3eadb9247df41bfef66149",
+      "path": "skills/no-comments/SKILL.md",
+      "sha256": "3fc1274fd6206cb491a1cda93bfa2258e756304ee1193d6e2454456fe7931afc"
+    },
+    "poteto-help": {
+      "blob": "914b344fd03657d8a681d991c6e249e453cbdcda",
+      "path": "skills/poteto-help/SKILL.md",
+      "sha256": "c3a92241db52f043a518e9e64909e510c58b03174761f8967843c05f3b52dc9f"
+    },
+    "poteto-mode": {
+      "blob": "c0cf538fd725728509c9b12035dd3eba4787f6db",
+      "path": "skills/poteto-mode/SKILL.md",
+      "sha256": "13935ec68499649d5f644a38c91055c8188d584e49fb1b59f0304ecb52c72f85"
+    },
+    "principle-attack-the-premise": {
+      "blob": "b5657741d7553affa5e4f1447b475478fc3552e0",
+      "path": "skills/principle-attack-the-premise/SKILL.md",
+      "sha256": "43ca6835f1678ab55016ab101e5b47413e9fdfaaedfb77e42dac702b510df9f4"
+    },
+    "principle-boundary-discipline": {
+      "blob": "aaea8c5c8678cb6f6eab9e8659732823e668f176",
+      "path": "skills/principle-boundary-discipline/SKILL.md",
+      "sha256": "3fee7ce89a74a9911e769e38b39f4505887b06842c36902e7a1733a4e5a07576"
+    },
+    "principle-build-the-lever": {
+      "blob": "3b0b020e44cb5aa83d81ee80acb61e795ef8ddd8",
+      "path": "skills/principle-build-the-lever/SKILL.md",
+      "sha256": "a236357fd7090fccc1a555a8113bb579b971c56b86b61f2223ffa60f4217f35e"
+    },
+    "principle-encode-lessons-in-structure": {
+      "blob": "440362b8a155b090a3c191ae7df3b659b3d10e0d",
+      "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+      "sha256": "9ab0e6d979982260ead6410e51709fba4e37add615871993ff8a4725b5f2af3d"
+    },
+    "principle-exhaust-the-design-space": {
+      "blob": "6ae3618a14d272e4561e6235f2995ea256ac6949",
+      "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+      "sha256": "d39814747a6770075e9e950094c1704104aa61b0c26fc2075feb2c8bade700e9"
+    },
+    "principle-experience-first": {
+      "blob": "f61c9629c8f8541767fc9ec34c3270718fef39e7",
+      "path": "skills/principle-experience-first/SKILL.md",
+      "sha256": "f8f61e0b0c215988b3199ae4b1f9e16c9443e5580906594feb23d48b12d3dafe"
+    },
+    "principle-explain-the-number": {
+      "blob": "9e7163068ba254cf56c83b3fa04b5415c839d33c",
+      "path": "skills/principle-explain-the-number/SKILL.md",
+      "sha256": "415aa700fbdc1dd7dc5dc7d34bcb91abe07534a7c7ee8f1cd6d9f57187446c30"
+    },
+    "principle-fix-root-causes": {
+      "blob": "5046e6f561c681b06e99f12c6233c7684bdb783d",
+      "path": "skills/principle-fix-root-causes/SKILL.md",
+      "sha256": "e148a7bdbb56c9e1b1382d9fd2c2239acf672b98dfd0027458884dc33c30a71b"
+    },
+    "principle-foundational-thinking": {
+      "blob": "b28d888b2cd8a3ab68347478a89de4736d733657",
+      "path": "skills/principle-foundational-thinking/SKILL.md",
+      "sha256": "64aec61f4d1f9f977662b3b90abac09865eaa1f80ee61da85c15adaa8dc84ae0"
+    },
+    "principle-guard-the-context-window": {
+      "blob": "77eb6b5fa5c058fb2399f59afb8198ec8e3f4a2a",
+      "path": "skills/principle-guard-the-context-window/SKILL.md",
+      "sha256": "478752e80498d65c173f52c95db65322bbc98fb31139e406e160e54a5a11aa2b"
+    },
+    "principle-laziness-protocol": {
+      "blob": "24060140353b8364af48b99bf7c15d538f9a7974",
+      "path": "skills/principle-laziness-protocol/SKILL.md",
+      "sha256": "44ec0cc302105cff3da36e1d192aba697a5dffd6c42ec3bf37df447b8a960960"
+    },
+    "principle-make-operations-idempotent": {
+      "blob": "46e376b6eadefc9ca830b69ba0353d45e8d87946",
+      "path": "skills/principle-make-operations-idempotent/SKILL.md",
+      "sha256": "74d80172141c4b4bad93220b092e4aac563c3a5b9b4b678dcb4e3ec415e3b69d"
+    },
+    "principle-migrate-callers-then-delete-legacy-apis": {
+      "blob": "4a15ec3399ef5ecd532bf430dc8fc647b87b8784",
+      "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "sha256": "439f2f94ac13aaf7ee478d63456d2e7e3c092874d097eb0ff0e37db2361fc549"
+    },
+    "principle-minimize-reader-load": {
+      "blob": "b47d848445f2868eed152dbb2f4f00b2baac7429",
+      "path": "skills/principle-minimize-reader-load/SKILL.md",
+      "sha256": "5b566bf8092c348778f0cece7bd52d24a6c65696b0237123b91c6ff960f22bb6"
+    },
+    "principle-model-the-domain": {
+      "blob": "cfcabeb33c8608263ac3f266fea406c4a53819d5",
+      "path": "skills/principle-model-the-domain/SKILL.md",
+      "sha256": "91bf93d08b94f35333f150293a1f96409470e07cbe5495a734e208b542116481"
+    },
+    "principle-never-block-on-the-human": {
+      "blob": "1fee409f5c6f05f6352f0b9b1088ee57559e47b0",
+      "path": "skills/principle-never-block-on-the-human/SKILL.md",
+      "sha256": "0e1598f72e991f8587606bef73d62bef87f59a2712a80f193ca2d12d7da5c4d0"
+    },
+    "principle-outcome-oriented-execution": {
+      "blob": "17f40130f74c4c599711e2e83fadba595b50968d",
+      "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+      "sha256": "922ade1be5f671575b3c93367c3d08c9dbb2f7444a42bacbfb834656724d61ac"
+    },
+    "principle-prove-it-works": {
+      "blob": "f5d6e384bf185ad145ef6105895cbb1322e67a37",
+      "path": "skills/principle-prove-it-works/SKILL.md",
+      "sha256": "51eed3556d36bde7d2ef6744f84b64c9242fd766ba2015ac055fcbc08e0b3ae4"
+    },
+    "principle-redesign-from-first-principles": {
+      "blob": "698ab4b7ca32653371935c9d10f55440863115fe",
+      "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+      "sha256": "55695361f155ba002be7236229a36f225afa957196b6539b755b7c6f5133f5dd"
+    },
+    "principle-separate-before-serializing-shared-state": {
+      "blob": "e830acd22eea5e7eadea86bf86dd91dce469a0dd",
+      "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "sha256": "f8695cfdd1ea97da605d234676564625e4da5a9daa6ba48d8f2189aaea59bac9"
+    },
+    "principle-sequence-verifiable-units": {
+      "blob": "c6bb6753337febf9430502fafe6b91b1a122b37b",
+      "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+      "sha256": "be75142173cc1bee37073857f4f9c4e0920675b387f51fc3e4b25f63a3ffef70"
+    },
+    "principle-subtract-before-you-add": {
+      "blob": "8d6c5692896bfb3233c285bd51944304edc30509",
+      "path": "skills/principle-subtract-before-you-add/SKILL.md",
+      "sha256": "bf7909f90c257a3f643b875bcf82f526c83eaef1273008e2b8c23e38215ae81a"
+    },
+    "principle-test-behavior-not-implementation": {
+      "blob": "cc633a08dae2611bb3dfda69b6719ca27beb2e0c",
+      "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+      "sha256": "0d1092aefb21dbf94a1a0af5534e1679b944c5b6d2b38103fd57d1ed571514a2"
+    },
+    "principle-type-system-discipline": {
+      "blob": "08f603624a28329530ddbfe2ad6c0c49cc26fca3",
+      "path": "skills/principle-type-system-discipline/SKILL.md",
+      "sha256": "a2682ce671a196a18bc766f3312cc77814dcbe7f93d24dbd08d1fabf6369bc13"
+    },
+    "recall": {
+      "blob": "f84fa3d1a7d4969d2171e7d1380e61bc2f79c3d9",
+      "path": "skills/recall/SKILL.md",
+      "sha256": "8844562c74bc4c745568cf6fea23f1675f189088412643224bc15d7d4cb84820"
+    },
+    "reflect": {
+      "blob": "8fa2265c9c7b451f7d3db950624872451d198a8c",
+      "path": "skills/reflect/SKILL.md",
+      "sha256": "de64e5d01013cf0f460c8a7edce26b8af3fe589336e3787808032d6d55d1d7c6"
+    },
+    "setup-benny": {
+      "blob": "5a73e3f8b072f73bff9b2bb89afe6230ee609d4b",
+      "path": "skills/setup-benny/SKILL.md",
+      "sha256": "fe8ce23b9b74057f9627515b642d657a4d45434e793cd9033825ce0eadb18d3c"
+    },
+    "setup-pstack": {
+      "blob": "cb8e555a697bb259cd3210f6989d15186f4f5ac2",
+      "path": "skills/setup-pstack/SKILL.md",
+      "sha256": "e5d389efbe657331b9c88db03601b6591c6855347d47f4530b43ec4c78890465"
+    },
+    "sharpen": {
+      "blob": "ccc1db3d31046720a63ccddd5805f81b1cbf2784",
+      "path": "skills/sharpen/SKILL.md",
+      "sha256": "ecf4b57193460b57fd37e12f9d4446c584d88895e9de9c23a25cc264ebe96cea"
+    },
+    "show-me-your-work": {
+      "blob": "ed52ef977538db36031b52daac1ccdd99f778e01",
+      "path": "skills/show-me-your-work/SKILL.md",
+      "sha256": "d664a136aab9426868b2ad61e83acef3e9b43657fcf480195e09195c74094939"
+    },
+    "statechart": {
+      "blob": "fe6b1234b80012f6e6f146ee62bda0fec31bdf4e",
+      "path": "skills/statechart/SKILL.md",
+      "sha256": "f4636959dcb7f1d77fd0782ec6cd03496c7005d97bf001d53b9bde17fb9bfd27"
+    },
+    "swarm": {
+      "blob": "6471e856054e30a2ab8fe38d0c65d8b2d8084957",
+      "path": "skills/swarm/SKILL.md",
+      "sha256": "76647685980f126c65f76db5f5f5cc06c6e9db4f0bdc1f418d4aef52cf821c59"
+    },
+    "tdd": {
+      "blob": "e12334dee055b930f260d634f2824ccd59932903",
+      "path": "skills/tdd/SKILL.md",
+      "sha256": "485365146b84c01a46408dfd35243603f6291dcff7f916616579f44a663cfeed"
+    },
+    "teach": {
+      "blob": "42d6cf6189a2c3784b0a4c347902fb21800ee2a1",
+      "path": "skills/teach/SKILL.md",
+      "sha256": "47b10b06c7146c3f42d077681610c4ac9312dad0e763033cbfd643baf70bbdd5"
+    },
+    "technical-writing": {
+      "blob": "af20f8d248698e8fb6b0bafdc1323c45a155c045",
+      "path": "skills/technical-writing/SKILL.md",
+      "sha256": "88d9c345414c87b077f4eeb2a39ae65694419f5b7cb79b435e3c73dea2b2011a"
+    },
+    "typescript-best-practices": {
+      "blob": "cd2ecfef0947c137810de241bada3fac46ffaf9d",
+      "path": "skills/typescript-best-practices/SKILL.md",
+      "sha256": "9cdaf7f943f4041e21841a2c4b45fd4bf347064b5c3ad4981c9293d8aaebed16"
+    },
+    "unslop": {
+      "blob": "38b3352dc21e67db66a6fdc48ee3b97bf55b2eb8",
+      "path": "skills/unslop/SKILL.md",
+      "sha256": "963058f57974dc27d9de63bfd38bb82be34907c3115774d984fcb10646762969"
+    },
+    "why": {
+      "blob": "fb92812f53f268104f494b30cb1c4ae7c98ed434",
+      "path": "skills/why/SKILL.md",
+      "sha256": "c0db2fc5807be5c76a2f99ac248b93e9abaefbd2ae17389b04fcb1ae47129c44"
+    }
+  },
+  "tree": "d2ef31b896f26567dbe564b205eb669c8d077b69",
+  "version": "0.5.0"
+}

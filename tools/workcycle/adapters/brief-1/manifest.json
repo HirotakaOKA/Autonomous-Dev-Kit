@@ -1,0 +1,10 @@
+{
+  "format": "workcycle.adapter/1",
+  "name": "brief",
+  "version": 1,
+  "checks": [
+    "form",
+    "evidence"
+  ],
+  "description": "文書全体の出典数と参照先を確認。各行の網羅性と意味は人が点検。"
+}

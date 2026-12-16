@@ -1,0 +1,12 @@
+{
+  "source": "synthetic",
+  "fixture": {
+    "rows": [
+      8,
+      null,
+      0,
+      4
+    ],
+    "selectedMs": 750
+  }
+}

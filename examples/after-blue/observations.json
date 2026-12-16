@@ -1,0 +1,71 @@
+{
+  "format": "observations/1",
+  "target": {
+    "name": "複数経路と統合時の通行幅",
+    "revision": "demo-1"
+  },
+  "candidate": "2f08eb829373e8a86eb66e373fc717593b270423c085da6bee19ba5a8fe2f6a0",
+  "contract": "649df07dbbeec881b06cc314349cec360449e17f16b71e4b213517f21d7f19c9",
+  "runs": [
+    {
+      "id": "roundTrip",
+      "values": {
+        "forward": true,
+        "reverse": true,
+        "resetCount": 0
+      }
+    },
+    {
+      "id": "separate",
+      "values": {
+        "left": 2400,
+        "right": 2400
+      }
+    },
+    {
+      "id": "jointBad",
+      "values": {
+        "value": 2100,
+        "accepted": false
+      }
+    },
+    {
+      "id": "jointGood",
+      "values": {
+        "value": 2250,
+        "accepted": true
+      }
+    },
+    {
+      "id": "engineScope",
+      "values": {
+        "ueExecuted": false,
+        "rtxMeasured": false
+      }
+    },
+    {
+      "id": "unavailableWorktree",
+      "values": {
+        "snapshotPresent": false,
+        "claimsNewVersion": false,
+        "approval": false
+      }
+    },
+    {
+      "id": "retainedFailure",
+      "values": {
+        "failedCandidateSaved": true,
+        "restoreFailedCandidate": false,
+        "baseRestorable": true
+      }
+    },
+    {
+      "id": "unverifiedHardware",
+      "values": {
+        "hostChecksOnly": true,
+        "packaged": false,
+        "frameTimeClaimed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "format": "observations/1",
+  "target": {
+    "name": "画面別の設定と互換表示",
+    "revision": "demo-1"
+  },
+  "candidate": "581aed33a368de8abc874a95013458da9d4cd59ae0dea250dc4ec2f4285613f8",
+  "contract": "83d9832c2d39c1004249b8d0cd6cb5178a75eb04fe813b3faa113f52db2b6e26",
+  "runs": [
+    {
+      "id": "portrait",
+      "values": {
+        "default": "low",
+        "minHitPx": 51,
+        "overflow": 0
+      }
+    },
+    {
+      "id": "landscape",
+      "values": {
+        "available": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "orientation": "landscape"
+      }
+    },
+    {
+      "id": "quota",
+      "values": {
+        "selected": "high",
+        "saved": "medium",
+        "afterReload": "medium",
+        "notice": true
+      }
+    },
+    {
+      "id": "contextLoss",
+      "values": {
+        "selected": "high",
+        "mirror": false,
+        "fallback": true
+      }
+    },
+    {
+      "id": "offline",
+      "values": {
+        "externalRequests": 0
+      }
+    },
+    {
+      "id": "corrupt",
+      "values": {
+        "savedValid": false,
+        "defaultLevel": "low",
+        "runnable": true
+      }
+    },
+    {
+      "id": "blocked",
+      "values": {
+        "selected": "medium",
+        "saved": false,
+        "notice": true
+      }
+    },
+    {
+      "id": "clock",
+      "values": {
+        "changedWhilePaused": false,
+        "firstFrame": "noon",
+        "afterResume": "noon"
+      }
+    },
+    {
+      "id": "fall",
+      "values": {
+        "resetToStable": true,
+        "mapKept": true
+      }
+    },
+    {
+      "id": "mirrorOnlyHigh",
+      "values": {
+        "regularPasses": [
+          0,
+          0,
+          1
+        ],
+        "fallbackPasses": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

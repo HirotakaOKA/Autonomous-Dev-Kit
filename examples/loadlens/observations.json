@@ -1,0 +1,90 @@
+{
+  "format": "observations/1",
+  "target": {
+    "name": "チャートの選択と確定",
+    "revision": "demo-1"
+  },
+  "candidate": "6aa077df125b19c57bbef7540837a2e61a201ed558888e74e28ad924aa45f98a",
+  "contract": "93bb0f2f2db8a4214420932223267bfa465073602c5fb1ad859ab0103eeab84a",
+  "runs": [
+    {
+      "id": "missing",
+      "values": {
+        "observed": 3,
+        "missing": 1,
+        "mean": 4
+      }
+    },
+    {
+      "id": "preview",
+      "values": {
+        "sequence": [
+          "select",
+          "inspect"
+        ],
+        "confirmed": false
+      }
+    },
+    {
+      "id": "enter",
+      "values": {
+        "sequence": [
+          "select",
+          "inspect",
+          "enter",
+          "commit"
+        ],
+        "confirmedMs": 750
+      }
+    },
+    {
+      "id": "cancel",
+      "values": {
+        "sequence": [
+          "select",
+          "escape"
+        ],
+        "commits": 0
+      }
+    },
+    {
+      "id": "sameTreeNewRevision",
+      "values": {
+        "treeMatches": true,
+        "revisionMatches": false,
+        "accepted": false
+      }
+    },
+    {
+      "id": "wrongUtc",
+      "values": {
+        "selectedMs": 750,
+        "confirmedMs": 250,
+        "accepted": false
+      }
+    },
+    {
+      "id": "missingProjection",
+      "values": {
+        "projected": false,
+        "accepted": false
+      }
+    },
+    {
+      "id": "narrow",
+      "values": {
+        "currentMs": 750,
+        "detailMs": 750,
+        "focusVisible": true
+      }
+    },
+    {
+      "id": "wide",
+      "values": {
+        "currentMs": 750,
+        "detailMs": 750,
+        "focusVisible": true
+      }
+    }
+  ]
+}

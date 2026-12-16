@@ -1,0 +1,6 @@
+interface:
+  display_name: "独立レビュー"
+  short_description: "提出物の第三者点検、根拠確認、差戻しを頼まれたときに、同じ候補と入力の引用を条件別に検査する。"
+  default_prompt: "$adk-review この提出物の条件ごとに、同じ版の根拠と見逃しを点検してください。"
+policy:
+  allow_implicit_invocation: false

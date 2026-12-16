@@ -1,0 +1,6 @@
+interface:
+  display_name: "利用者の操作確認"
+  short_description: "実画面での入力順、保存、対象の入れ替わり、再読込、バックアップの互換性を点検するときに使う。"
+  default_prompt: "$adk-ui-check 通常操作のあと、対象のすり替わりと保存失敗の対照も確認してください。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,19 @@
+{
+  "id": "supply",
+  "title": "架空の入出庫資料から締日までの未出庫数を報告",
+  "target": {
+    "name": "未出庫表",
+    "revision": "2027-03-14"
+  },
+  "adapter": "balance@1",
+  "limit": 1,
+  "review": "anchored/1",
+  "inputs": {
+    "orders": "orders.csv",
+    "dispatch": "dispatch.csv"
+  },
+  "criteria": {
+    "population": "依頼と確定明細の各先頭キーは一意、不明伝票や負数を認めない。",
+    "remaining": "3月14日当日の出庫を含み、翌日分を除く。全伝票を0を含む未出庫数で報告。"
+  }
+}

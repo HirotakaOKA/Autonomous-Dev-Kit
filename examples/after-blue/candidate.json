@@ -1,0 +1,8 @@
+{
+  "source": "synthetic",
+  "fixture": {
+    "unit": "mm",
+    "clearance": 2200,
+    "synthetic": true
+  }
+}

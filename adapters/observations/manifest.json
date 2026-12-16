@@ -1,0 +1,7 @@
+{
+  "format": "workcycle.adapter/1",
+  "name": "observations",
+  "version": 1,
+  "checks": ["subject", "coverage", "behavior"],
+  "description": "固定した候補、要求、全事例の観測値と順序を照合。実際の計測方法や人の判断は別に審査する。"
+}

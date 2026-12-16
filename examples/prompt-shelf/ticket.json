@@ -1,0 +1,20 @@
+{
+  "id": "draft",
+  "title": "下書き誤挿入の防止とバックアップ互換",
+  "target": {
+    "name": "下書き誤挿入の防止とバックアップ互換",
+    "revision": "demo-1"
+  },
+  "adapter": "observations@1",
+  "limit": 2,
+  "review": "anchored/1",
+  "inputs": {
+    "candidate": "candidate.json",
+    "contract": "contract.json"
+  },
+  "criteria": {
+    "subject": "提出した版と、固定した合成候補・検査条件が一致する。",
+    "coverage": "すべての事例について指定の観測項目を過不足なく一度ずつ記録する。",
+    "behavior": "指定した各事例で操作順と結果を確認する。合成入力で確認できない実機条件を別途審査する。"
+  }
+}

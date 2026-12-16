@@ -1,0 +1,6 @@
+interface:
+  display_name: "並列作業の割当"
+  short_description: "複数の担当へ役割、依存、上限を割り当てるとき、または単独で通る枝を統合して再試験するときに使う。"
+  default_prompt: "$adk-fleet 各担当の作業範囲、上限、合流時の負例を決めてください。"
+policy:
+  allow_implicit_invocation: false
