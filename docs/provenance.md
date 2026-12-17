@@ -46,4 +46,4 @@ Prompt Shelf と AFTER BLUE は保存元の履歴末尾を移送先で照合し�
 
 ## 取扱い
 
-各私有プロジェクトの共通キット部分には公開再配布のための包括的な許諾を確認していない。本人の非公開利用を前提にし、独自コードや元の製品に一括でオープンソースライセンスを設定しない。LoadLens の VoltAgent 由来の役割ファイルや外部デザイン資産は転記せず、5役の設定をこのキット向けに新規作成した。pstack 由来の部分は [MIT](../third_party/pstack/LICENSE) と [NOTICE](../third_party/pstack/NOTICE) を保持する。
+各私有プロジェクトの共通キット部分には公開再配布のための包括的な許諾を確認していない。公開設定はこのリポジトリの閲覧範囲を定めるもの。本体や元の製品に一括でオープンソースライセンスを設定するものではない。LoadLens の VoltAgent 由来の役割ファイルや外部デザイン資産は転記せず、5役の設定をこのキット向けに新規作成した。pstack 由来の部分は [MIT](../third_party/pstack/LICENSE) と [NOTICE](../third_party/pstack/NOTICE) を保持する。
