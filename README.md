@@ -38,6 +38,10 @@ python3 -IB kit.py form ../first-run --expect CHECKPOINT --out ../first-review.j
 | Codex と組み合わせる | [Skills、MCP、役割、Hook](docs/integrations.md) | 明示呼出し、読取専用の図書、再開の案内 |
 | pstack を必要な範囲で使う | [固定版と使い方](docs/pstack.md) | 59資料、工程別の参照、任意の計画検査 |
 
+## 公開版への反映
+
+このリポジトリは非公開の正本です。配布時は [公開リリース運用](docs/public-release.md) に従い、公開可能なものだけを別リポジトリへ切り出します。
+
 ## どこまで自動か
 
 **自動**　入力と候補の固定、検査、差戻し回数、依存、版の照合。`kit.py` は自動で採用、Git 更新、外部送信を行いません。
